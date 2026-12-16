@@ -1,0 +1,15 @@
+{
+  "name": "store-audit",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "audit": "node src/cli.js",
+    "test": "node --test test/audit.test.js"
+  },
+  "description": "Checks a Shopify store's public pages against Google Merchant Center rules"
+}
